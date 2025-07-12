@@ -3,13 +3,14 @@
 
 
 *🌐 Context and Motivation*
+
 Economic recessions carry severe consequences—rising unemployment, reduced household incomes, higher inequality, and significant government budget deficits. Predicting recessions in advance can help policymakers, businesses, and financial institutions prepare mitigation strategies. Historically, however, very few economic downturns have been predicted months before they occurred, often due to limitations in traditional statistical methods, which assume linearity and struggle with dynamic, high-dimensional economic data.
 
 The global shock of the Covid-19 pandemic underlined this challenge: economic indicators changed unpredictably, creating a pressing need for more robust and adaptive prediction models.
 
 
 
-🔍 Problem Addressed
+****🔍 Problem Addressed****
 The study focused on improving recession prediction by tackling two core challenges:
 
 Imbalanced data: Economic datasets typically contain many more “no recession” periods than “recession” periods, which can bias machine learning (ML) models.
