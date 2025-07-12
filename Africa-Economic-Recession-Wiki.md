@@ -22,37 +22,37 @@ Feature relevance: Including irrelevant or redundant economic indicators can deg
 
 *⚙️ Methodological Approach*
 
-The study applied a machine learning pipeline that combined:
+
+_The study applied a machine learning pipeline that combined:_
 
 Data preprocessing and feature engineering: Cleaning data, managing outliers, and transforming raw indicators into features suitable for ML.
 
-Handling class imbalance: Using techniques like:
+
+_Handling class imbalance: Using techniques like:_
 
 SMOTE (Synthetic Minority Oversampling Technique): Generates synthetic minority class examples by interpolating between existing ones.
 
 ADASYN (Adaptive Synthetic Sampling): Focuses more on minority class samples that are harder to learn.
 
 
-Feature selection:
+_Feature selection:_
 
 Filter methods: Use statistical measures (e.g., correlation) independent of the model to select features.
 
 Wrapper methods: Evaluate subsets of features by their effect on a classifier’s performance.
 
 
-Machine Learning Models:
+_Machine Learning Models:_
 
 Random Forest (RF): An ensemble of decision trees that aggregates predictions to improve stability and accuracy.
 
 Artificial Neural Network (ANN): Capable of modeling complex, non-linear relationships between features and outcomes.
 
-Model evaluation: Multiple metrics were applied to fairly assess performance, including:
 
-Precision, Recall, F1 Score: Focused on classification accuracy.
+_Model evaluation:_ Multiple metrics were applied to fairly assess performance, including: Precision, Recall, F1 Score: Focused on classification accuracy.
+_ROC curves and AUC:_ Evaluating trade-offs between true positives and false positives.
 
-ROC curves and AUC: Evaluating trade-offs between true positives and false positives.
-
-Additional measures: Cohen’s Kappa, Matthews Correlation Coefficient, RMSE, etc.
+_Additional measures:_ Cohen’s Kappa, Matthews Correlation Coefficient, RMSE, etc.
 
 
 
