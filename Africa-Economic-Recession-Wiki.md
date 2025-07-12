@@ -10,7 +10,8 @@ The global shock of the Covid-19 pandemic underlined this challenge: economic in
 
 
 
-****🔍 Problem Addressed****
+*🔍 Problem Addressed*
+
 The study focused on improving recession prediction by tackling two core challenges:
 
 Imbalanced data: Economic datasets typically contain many more “no recession” periods than “recession” periods, which can bias machine learning (ML) models.
@@ -19,7 +20,7 @@ Feature relevance: Including irrelevant or redundant economic indicators can deg
 
 
 
-⚙️ Methodological Approach
+_⚙️ Methodological Approach_
 The study applied a machine learning pipeline that combined:
 
 Data preprocessing and feature engineering: Cleaning data, managing outliers, and transforming raw indicators into features suitable for ML.
