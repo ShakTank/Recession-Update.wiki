@@ -20,7 +20,8 @@ Feature relevance: Including irrelevant or redundant economic indicators can deg
 
 
 
-_⚙️ Methodological Approach_
+*⚙️ Methodological Approach*
+
 The study applied a machine learning pipeline that combined:
 
 Data preprocessing and feature engineering: Cleaning data, managing outliers, and transforming raw indicators into features suitable for ML.
@@ -31,11 +32,13 @@ SMOTE (Synthetic Minority Oversampling Technique): Generates synthetic minority 
 
 ADASYN (Adaptive Synthetic Sampling): Focuses more on minority class samples that are harder to learn.
 
+
 Feature selection:
 
 Filter methods: Use statistical measures (e.g., correlation) independent of the model to select features.
 
 Wrapper methods: Evaluate subsets of features by their effect on a classifier’s performance.
+
 
 Machine Learning Models:
 
@@ -53,7 +56,7 @@ Additional measures: Cohen’s Kappa, Matthews Correlation Coefficient, RMSE, et
 
 
 
-📊 Key Findings
+*📊 Key Findings*
 Random Forest outperformed ANN in predicting recession events on the dataset.
 
 Applying SMOTE and ADASYN improved the model’s ability to identify recession periods by reducing bias toward the majority class.
@@ -64,5 +67,5 @@ The study showed that machine learning models could effectively complement or ou
 
 
 
-📌 Conclusion
+*📌 Conclusion*
 The dissertation effectively showed that machine learning models—when combined with careful data balancing and feature selection—offer a promising alternative to traditional econometric models for predicting economic recessions. This work lays the groundwork for broader adoption of ML in economic policy analysis, financial forecasting, and crisis preparedness.
